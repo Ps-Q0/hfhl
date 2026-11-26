@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Food, Happy Life | Alimentación Saludable y ODS 3</title>
+  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/menu.js" defer></script>
+  <script src="js/perfil-salud.js" defer></script>
+  <script src="js/plan-nutricional.js" defer></script>
+  <script src="js/asistente-hai.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <!-- Encabezado principal con identidad Happy Food, Happy Life -->
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="#inicio" aria-label="Happy Food, Happy Life, ir al inicio">
+        <span class="logo-emoji" aria-hidden="true">🥗</span>
+        <span>Happy Food, Happy Life</span>
+      </a>
+
+      <button id="boton-menu" class="hamburguesa" type="button"
+              aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
+        <span class="lineas" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span id="texto-menu">Menú</span>
+      </button>
+
+      <nav id="navegacion" class="navegacion" aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#herramientas">Herramientas</a></li>
+          <li><a href="#proposito">Propósito ODS 3</a></li>
+          <li><a href="#como-funciona">Cómo funciona</a></li>
+          <li><a href="#testimonios">Comunidad</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <!-- Sección Hero principal -->
+    <section id="inicio" class="hero contenedor dos-columnas" aria-labelledby="titulo">
+      <div>
+        <p class="etiqueta">Salud alimenticia · ODS 3</p>
+        <h1 id="titulo">Happy Food,<br>Happy Life</h1>
+        <p>Conoce el valor nutricional de tus comidas, registra tus hábitos diarios y recibe orientación personalizada para cuidar tu bienestar sin complicaciones.</p>
+        <div class="hero-acciones">
+          <a class="boton" href="#herramientas">Explorar herramientas</a>
+          <a class="enlace" href="#proposito">Conocer el proyecto</a>
+        </div>
+        <p class="nota">Plataforma web interactiva con asistencia accesible para decisiones alimenticias conscientes.</p>
+      </div>
+
+      <figure class="postal">
+        <img class="foto"
+             src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=900&auto=format&fit=crop&q=80"
+             alt="Bowl saludable con vegetales frescos, granos y palta"
+             width="900" height="675">
+        <figcaption>Comer bien todos los días empieza por entender qué hay en tu plato.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Sección de acceso a las 4 mini-pestañas superpuestas -->
+    <section id="herramientas" class="seccion fondo" aria-labelledby="titulo-herramientas">
+      <div class="contenedor">
+        <p class="etiqueta">Módulos interactivos</p>
+        <h2 id="titulo-herramientas">Tu asistente nutricional en un clic</h2>
+        <p>Abre cada herramienta en una mini-pestaña superpuesta diseñada para navegar con claridad desde celular o computadora.</p>
+
+        <div class="barra-pestanas-modal" role="group" aria-label="Abrir herramientas nutricionales">
+          <button type="button" class="btn-abrir-pestana" data-target="pestana-perfil" aria-haspopup="dialog">
+            🎤 Perfil de Salud (Voz)
+          </button>
+          <button type="button" class="btn-abrir-pestana" data-target="pestana-plan" aria-haspopup="dialog">
+            🥗 Plan Nutricional (IA)
+          </button>
+          <button type="button" class="btn-abrir-pestana" data-target="pestana-validador" aria-haspopup="dialog">
+            📷 Validar Alimento
+          </button>
+          <button type="button" class="btn-abrir-pestana" data-target="pestana-guia" aria-haspopup="dialog">
+            💬 Guía y Preguntas
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Propósito y vínculo con el ODS 3 -->
+    <section id="proposito" class="seccion contenedor dos-columnas" aria-labelledby="titulo-proposito">
+      <img class="foto"
+           src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=900&auto=format&fit=crop&q=80"
+           alt="Preparación de alimentos naturales ricos en nutrientes"
+           width="900" height="675" loading="lazy">
+      <div>
+        <p class="etiqueta">Nuestro propósito</p>
+        <h2 id="titulo-proposito">Nutrición clara para prevenir problemas de salud</h2>
+        <p>Muchas personas abandonan sus metas alimenticias porque las tablas nutricionales son difíciles de interpretar o los formularios resultan agotadores.</p>
+        <h3>Alineado con el ODS 3: Salud y Bienestar</h3>
+        <p><strong>Happy Food, Happy Life</strong> acerca información nutricional comprensible, recomendaciones explicables y consejos amigables para prevenir la anemia y fomentar hábitos sostenibles.</p>
+      </div>
+    </section>
+
+    <!-- Pasos de uso -->
+    <section id="como-funciona" class="seccion fondo" aria-labelledby="titulo-pasos">
+      <div class="contenedor">
+        <p class="etiqueta">Un recorrido simple</p>
+        <h2 id="titulo-pasos">Tres pasos para mejorar tu alimentación</h2>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <span class="numero">01 / Configura</span>
+            <h3>Define tu perfil</h3>
+            <p>Dicta por voz o selecciona tus preferencias dietéticas, alergias y objetivos de salud.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="numero">02 / Consulta</span>
+            <h3>Analiza tus platos</h3>
+            <p>Usa el botón central inferior o el validador para conocer calorías, ingredientes y consejos.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="numero">03 / Mantén</span>
+            <h3>Organiza tus hábitos</h3>
+            <p>Explora sugerencias explicables y registra tus metas diarias de hidratación y comida sana.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonio / impacto -->
+    <section id="testimonios" class="seccion contenedor" aria-label="Experiencia de usuario">
+      <blockquote>“Ahora sé qué aporta cada plato antes de elegir mi almuerzo y puedo ajustar mis comidas sin complicarme con cálculos”.</blockquote>
+      <p class="nota">Caso representativo de uso cotidiano en Happy Food, Happy Life.</p>
+    </section>
+
+    <!-- MINI-PESTAÑA 1: Perfil de Salud (Voz + Manual) -->
+    <dialog id="pestana-perfil" class="mini-pestana" aria-labelledby="titulo-pestana-perfil">
+      <div class="cabecera-pestana">
+        <h3 id="titulo-pestana-perfil">Perfil de Salud y Bienestar</h3>
+        <button type="button" class="btn-cerrar-pestana" aria-label="Cerrar pestaña de Perfil de Salud">✕</button>
+      </div>
+
+      <p>Dicta en lenguaje natural o completa tus datos manualmente.</p>
+
+      <div class="barra-voz">
+        <button id="btn-voz-perfil" type="button" class="btn-voz" aria-pressed="false">🎤 Dictar por voz</button>
+        <span id="estado-voz" class="estado-voz" role="status" aria-live="polite">Dictado inactivo</span>
+      </div>
+
+      <div id="caja-transcripcion" class="caja-transcripcion" hidden>
+        <label for="transcripcion-editable">Transcripción editable antes de aplicar:</label>
+        <textarea id="transcripcion-editable" rows="2"></textarea>
+        <div class="acciones-transcripcion">
+          <button id="btn-aplicar-voz" type="button" class="btn-secundario-verde">Aplicar al formulario</button>
+          <button id="btn-limpiar-voz" type="button" class="btn-neutro">Limpiar dictado</button>
+        </div>
+      </div>
+
+      <form id="form-perfil" class="formulario-perfil">
+        <div class="grupo-formulario">
+          <label for="preferencias">Preferencias dietéticas:</label>
+          <select id="preferencias" name="preferencias" required>
+            <option value="">Selecciona una opción</option>
+            <option value="omnivoro">Omnívoro</option>
+            <option value="vegetariano">Vegetariano</option>
+            <option value="vegano">Vegano</option>
+          </select>
+        </div>
+
+        <div class="grupo-formulario">
+          <label for="alergias">Alergias o restricciones:</label>
+          <input type="text" id="alergias" name="alergias" placeholder="Ej. lactosa, gluten, frutos secos">
+        </div>
+
+        <div class="grupo-formulario">
+          <label for="objetivo">Objetivo de salud:</label>
+          <select id="objetivo" name="objetivo" required>
+            <option value="">Selecciona tu objetivo</option>
+            <option value="prevencion-anemia">Prevención de anemia (Alto en hierro)</option>
+            <option value="bajar-peso">Bajar de peso / Control calórico</option>
+            <option value="energia">Aumentar energía diaria</option>
+            <option value="equilibrio">Dieta equilibrada general</option>
+          </select>
+        </div>
+
+        <button id="btn-generar" type="submit" class="btn-primario" disabled>Generar mi plan</button>
+      </form>
+
+      <div id="resultado-plan" class="resultado-plan" hidden aria-live="polite">
+        <h4>Tu Plan de Comidas Personalizado</h4>
+        <p id="detalle-plan"></p>
+      </div>
+    </dialog>
+
+    <!-- MINI-PESTAÑA 2: Plan Nutricional (IA Explicable + Hábitos) -->
+    <dialog id="pestana-plan" class="mini-pestana" aria-labelledby="titulo-pestana-plan">
+      <div class="cabecera-pestana">
+        <h3 id="titulo-pestana-plan">Plan Nutricional y Hábitos</h3>
+        <button type="button" class="btn-cerrar-pestana" aria-label="Cerrar pestaña de Plan Nutricional">✕</button>
+      </div>
+
+      <div id="recomendaciones-ia" class="bloque-recomendaciones" aria-live="polite">
+        <div class="encabezado-ia">
+          <h4>Sugerencias Diarias</h4>
+          <span id="resumen-perfil-ia" class="etiqueta-perfil">Perfil: Equilibrio general</span>
+        </div>
+        <div id="grid-sugerencias" class="grid-sugerencias"></div>
+      </div>
+
+      <h4>Registrar Nuevo Hábito</h4>
+      <div id="mensaje-feedback" class="mensaje" hidden role="status" aria-live="polite"></div>
+
+      <form id="form-nutricional" class="formulario-nutricion" novalidate>
+        <div class="campo">
+          <label for="nombre-tarea">Nombre de la tarea o hábito *</label>
+          <input type="text" id="nombre-tarea" name="nombreTarea" placeholder="Ej. Tomar 2L de agua">
+        </div>
+        <div class="campo">
+          <label for="categoria-tarea">Categoría *</label>
+          <select id="categoria-tarea" name="categoriaTarea">
+            <option value="">-- Selecciona una categoría --</option>
+            <option value="Hidratación">Hidratación</option>
+            <option value="Alimentación Saludable">Alimentación Saludable</option>
+            <option value="Prevención / Suplementos">Prevención / Suplementos</option>
+            <option value="Planificación">Planificación</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="prioridad-tarea">Prioridad *</label>
+          <select id="prioridad-tarea" name="prioridadTarea">
+            <option value="">-- Selecciona la prioridad --</option>
+            <option value="Alta">Alta</option>
+            <option value="Media">Media</option>
+            <option value="Baja">Baja</option>
+          </select>
+        </div>
+        <button type="submit" id="btn-guardar" class="btn-primario">Guardar Hábito</button>
+      </form>
+
+      <h4>Lista de Control Diario</h4>
+      <ul id="lista-tareas" class="lista-tareas"></ul>
+    </dialog>
+
+    <!-- MINI-PESTAÑA 3: Validación Multimodal de Alimentos -->
+    <dialog id="pestana-validador" class="mini-pestana" aria-labelledby="titulo-pestana-validador">
+      <div class="cabecera-pestana">
+        <h3 id="titulo-pestana-validador">Validación de Alimentos y Etiquetas</h3>
+        <button type="button" class="btn-cerrar-pestana" aria-label="Cerrar pestaña de Validación de Alimentos">✕</button>
+      </div>
+
+      <label for="input-alimento-hai" class="etiqueta-campo">Foto de plato o etiqueta:</label>
+      <input id="input-alimento-hai" type="file" accept="image/*" capture="environment">
+
+      <label for="tipo-muestra-hai" class="etiqueta-campo">O elige una muestra rápida:</label>
+      <select id="tipo-muestra-hai">
+        <option value="ensalada-garbanzos">Bowl de garbanzos, espinaca y palta</option>
+        <option value="yogurt-griego">Yogurt natural y granola con lactosa</option>
+        <option value="snack-ultraprocesado">Snack frito con exceso de sodio y azúcar</option>
+      </select>
+
+      <button id="btn-validar-alimento" type="button" class="btn-secundario-verde">Analizar alimento</button>
+
+      <div id="panel-diagnostico-hai" class="diagnostico-hai" hidden aria-live="polite">
+        <div class="cabecera-diagnostico">
+          <h4 id="titulo-diagnostico">Resultado del análisis</h4>
+          <span id="badge-clasificacion" class="badge-estado">Apto</span>
+        </div>
+        <img id="preview-alimento-hai" src="" alt="Vista previa del alimento analizado" class="preview-alimento" hidden>
+        <p><strong>Confianza visual:</strong> <span id="confianza-alimento">92%</span></p>
+        <p><strong>Ingredientes detectados:</strong> <span id="ingredientes-detectados">--</span></p>
+        <p id="motivo-clasificacion" class="motivo-texto"></p>
+
+        <div class="correccion-ingrediente">
+          <label for="input-corregir-ingrediente">Corregir ingrediente detectado:</label>
+          <div class="fila-correccion">
+            <input id="input-corregir-ingrediente" type="text" placeholder="Ej. sin lactosa, avena">
+            <button id="btn-corregir-ingrediente" type="button" class="btn-neutro">Corregir ingrediente</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- MINI-PESTAÑA 4: Asistente Conversacional Contextual -->
+    <dialog id="pestana-guia" class="mini-pestana" aria-labelledby="titulo-pestana-guia">
+      <div class="cabecera-pestana">
+        <h3 id="titulo-pestana-guia">Asistente Nutricional Happy Food</h3>
+        <div class="controles-chat">
+          <button id="btn-reiniciar-chat" type="button" class="btn-neutro" aria-label="Reiniciar conversación">Reiniciar</button>
+          <button type="button" class="btn-cerrar-pestana" aria-label="Cerrar pestaña de Guía">✕</button>
+        </div>
+      </div>
+
+      <p class="aviso-medico-hai">
+        <strong>Aviso:</strong> Sugerencias orientativas; no reemplazan consejo médico profesional.
+      </p>
+
+      <div id="mensajes-chat" class="mensajes-chat" aria-live="polite"></div>
+
+      <div id="chips-chat" class="chips-chat" role="group" aria-label="Respuestas rápidas">
+        <button type="button" class="chip-chat" data-pregunta="inicio">¿Por dónde empezar?</button>
+        <button type="button" class="chip-chat" data-pregunta="sustitucion">Sustituir arroz blanco</button>
+        <button type="button" class="chip-chat" data-pregunta="perfil">Ir a Perfil de Salud</button>
+        <button type="button" class="chip-chat" data-pregunta="validar">Validar un alimento</button>
+      </div>
+    </dialog>
+  </main>
+
+  <!-- Botón flotante circular central inferior (Consulta rápida de platos) -->
+  <button id="btn-flotante-plato" class="boton-flotante-circular" type="button" aria-label="Consultar valor nutricional de un plato" aria-haspopup="dialog">
+    <span aria-hidden="true">📷</span>
+  </button>
+
+  <dialog id="modalSubida" class="mi-modal" aria-labelledby="titulo-modal-subida">
+    <h3 id="titulo-modal-subida">Consulta Nutricional de tu Plato</h3>
+    <p>Elige un plato de la lista, sube una imagen o toma una foto desde tu celular:</p>
+
+    <div class="modal-campo">
+      <label for="select-plato-rapido">Elegir plato (10 opciones):</label>
+      <select id="select-plato-rapido">
+        <option value="">-- Selecciona un plato --</option>
+        <option value="ensalada-cesar">Ensalada César con Pollo</option>
+        <option value="bowl-quinoa">Bowl de Quinoa y Verduras</option>
+        <option value="guiso-lentejas">Guiso de Lentejas Andino</option>
+        <option value="pescado-plancha">Pescado a la Plancha con Arroz Integral</option>
+        <option value="avena-frutas">Bowl de Avena con Frutas y Chía</option>
+        <option value="tortilla-espinaca">Tortilla de Espinacas</option>
+        <option value="pechuga-brocoli">Pechuga Asada con Brócoli</option>
+        <option value="salmon-esparragos">Salmón al Horno con Espárragos</option>
+        <option value="sopa-verduras">Sopa de Verduras Casera</option>
+        <option value="pasta-integral">Pasta Integral con Tomate y Albahaca</option>
+      </select>
+    </div>
+
+    <div class="modal-campo">
+      <label for="input-foto-plato">Seleccionar imagen de archivos:</label>
+      <input id="input-foto-plato" type="file" accept="image/*">
+    </div>
+
+    <div class="modal-campo">
+      <button id="btn-tomar-foto-movil" type="button" class="btn-secundario-verde">📸 Tomar foto (Celular)</button>
+      <input id="input-camara-movil" type="file" accept="image/*" capture="environment" hidden>
+    </div>
+
+    <div class="modal-acciones">
+      <button id="btn-analizar-plato" type="button" class="btn-modal-verde">Ver valor nutricional</button>
+      <button id="btn-cancelar-modal" type="button" class="btn-modal-rojo">Cerrar</button>
+    </div>
+  </dialog>
+
+  <dialog id="modalAnalisis" class="mi-modal" aria-labelledby="titulo-modal-analisis">
+    <h3 id="titulo-modal-analisis">Valor Nutricional del Plato</h3>
+    <div class="tarjeta-analisis">
+      <h4 id="nombre-plato-resultado">Bowl de Quinoa y Verduras</h4>
+      <img id="img-resultado-plato"
+           src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=600&auto=format&fit=crop&q=80"
+           alt="Imagen referencial del plato seleccionado"
+           class="img-analisis">
+      <p id="nutrientes-plato-resultado"><strong>310 kcal</strong> · Proteínas: 14g · Fibra: 8g</p>
+      <p id="consejo-plato-resultado" class="consejo-analisis">
+        <em>Consejo amigable:</em> Excelente fuente de energía sostenida y fibra. Acompáñalo con agua natural para mantener una buena hidratación.
+      </p>
+    </div>
+    <div class="modal-acciones">
+      <button id="btn-volver-menu-plato" type="button" class="btn-modal-verde">Volver al menú</button>
+      <button id="btn-cerrar-analisis" type="button" class="btn-modal-oscuro">Salir</button>
+    </div>
+  </dialog>
+
+  <!-- Pie de página propio de Happy Food, Happy Life -->
+  <footer class="pie">
+    <div class="contenedor">
+      <p><strong>Happy Food, Happy Life</strong> · Alimentación saludable y bienestar (ODS 3)</p>
+      <p>Proyecto académico de Interacción Humano-Computador · Información orientativa no médica.</p>
+      <p>© 2026 Happy Food, Happy Life</p>
+    </div>
+  </footer>
+</body>
+</html>
