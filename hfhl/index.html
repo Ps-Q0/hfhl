@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Food, Happy Life | ACME</title>
+  <link rel="icon" type="image/svg+xml" href="iconos/favicon.svg">
+  <link rel="stylesheet" href="css/estilos.css">
+  <script src="js/menu.js" defer></script>
+  <script src="js/perfil-salud.js" defer></script>
+  <script src="js/plan-nutricional.js" defer></script>
+  <script src="js/asistente-hai.js" defer></script>
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+
+  <header class="cabecera">
+    <div class="contenedor barra">
+      <a class="marca" href="#inicio" aria-label="ACME, ir al inicio">
+        <img src="iconos/favicon.svg" alt="" width="42" height="42">
+        ACME
+      </a>
+
+      <button id="boton-menu" class="hamburguesa" type="button"
+              aria-controls="navegacion" aria-expanded="false" aria-label="Abrir menú">
+        <span class="lineas" aria-hidden="true"><span></span><span></span><span></span></span>
+        <span id="texto-menu">Menú</span>
+      </button>
+
+      <nav id="navegacion" class="navegacion" aria-label="Navegación principal">
+        <ul class="menu">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+          <li>
+            <details id="resolver" class="desplegable">
+              <summary>Resolver</summary>
+              <ul class="submenu">
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#orientador">Ver objetos</a></li>
+                <li><a href="#contacto">Solicitar devolución</a></li>
+                <li><a href="#perfil-salud">Perfil de salud</a></li>
+                <li><a href="#plan-nutricional">Plan nutricional</a></li>
+                <li><a href="#validador-alimentos">Validar alimento</a></li>
+              </ul>
+            </details>
+          </li>
+          <li><a href="recursos.html">Video y guía</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+
+    <section id="inicio" class="hero contenedor dos-columnas" aria-labelledby="titulo">
+      <div>
+        <p class="etiqueta">Nunca te olvides comer sano</p>
+        <h1 id="titulo">HealFoodHappyLife<br>(No arruines tu vida)</h1>
+        <p>Toma el control de tu dieta, registra tus comidas y cuida tu salud.</p>
+        <a class="boton" href="#plan-nutricional">Crear plan nutricional</a>
+        <a class="enlace" href="recursos.html">Conocer la iniciativa</a>
+        <p class="nota">Caso ODS salud nutricional.</p>
+      </div>
+      <figure class="postal">
+        <img class="foto" src="imagenes/mochila.jpg" alt="Mochila preparada para una salida" width="1000" height="667">
+        <figcaption>Hay cosas que merecen volver contigo.</figcaption>
+      </figure>
+    </section>
+
+    <section id="nosotros" class="seccion fondo">
+      <div class="contenedor dos-columnas">
+        <img class="foto" src="imagenes/feria.jpg" alt="Productos y puestos de una feria" width="1000" height="667" loading="lazy">
+        <div>
+          <p class="etiqueta">Una mesa de ayuda entre los puestos</p>
+          <h2>No todo lo que se pierde se reemplaza.</h2>
+          <p>ACME es una oficina ficticia de objetos extraviados en ferias itinerantes. Cuando el evento se traslada, las personas no saben a quién preguntar ni dónde quedó lo encontrado.</p>
+          <h3>Nuestra propuesta</h3>
+          <p>Reunir referencias de objetos y orientar una solicitud de devolución desde una sola web.</p>
+          <p>El caso se vincula de forma pedagógica con el ODS 11 y el cuidado de los espacios de encuentro comunitario.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="seccion contenedor">
+      <p class="etiqueta">Un recorrido sencillo</p>
+      <h2>Del “lo perdí” al “por aquí”.</h2>
+      <div class="tarjetas">
+        <article class="tarjeta">
+          <span class="numero">01 / Mira</span>
+          <h3>Reconoce un objeto</h3>
+          <p>Revisa las referencias ficticias del puesto de objetos encontrados.</p>
+          <a href="#orientador">Ver referencias</a>
+        </article>
+        <article class="tarjeta">
+          <span class="numero">02 / Cuenta</span>
+          <h3>Describe un detalle</h3>
+          <p>Prueba una solicitud con una característica que permita reconocer tu objeto.</p>
+          <a href="#contacto">Probar solicitud</a>
+        </article>
+        <article class="tarjeta">
+          <span class="numero">03 / Vuelve</span>
+          <h3>Conoce el siguiente paso</h3>
+          <p>Consulta cómo sería el acompañamiento de la mesa de ayuda.</p>
+          <a href="recursos.html">Ver la guía</a>
+        </article>
+      </div>
+    </section>
+
+    <!-- Barra de acceso a mini-pestañas superpuestas (accesible por teclado y ratón) -->
+    <section id="accesos-rapidos" class="seccion contenedor" aria-labelledby="titulo-accesos">
+      <h2 id="titulo-accesos">Herramientas Interactivas</h2>
+      <p>Abre cada módulo en una mini-pestaña superpuesta sin saturar la página principal.</p>
+
+      <div class="barra-pestanas-modal" role="group" aria-label="Abrir módulos interactivos">
+        <button type="button" class="btn-abrir-pestana" data-target="pestana-perfil" aria-haspopup="dialog">
+          🎤 Perfil de Salud (Voz)
+        </button>
+        <button type="button" class="btn-abrir-pestana" data-target="pestana-plan" aria-haspopup="dialog">
+          🥗 Plan Nutricional (IA)
+        </button>
+        <button type="button" class="btn-abrir-pestana" data-target="pestana-validador" aria-haspopup="dialog">
+          📷 Validar Alimento
+        </button>
+        <button type="button" class="btn-abrir-pestana" data-target="pestana-guia" aria-haspopup="dialog">
+          💬 Guía y Preguntas
+        </button>
+      </div>
+    </section>
+
+    <!-- INTEGRANTE 1: Perfil de Salud con Voz (Web Speech API) + Control Manual -->
+    <section id="perfil-salud" class="seccion fondo">
+      <div class="contenedor">
+        <h2>Crea tu Perfil de Salud y Bienestar</h2>
+        <p>Completa tus datos de forma manual o dicta en lenguaje natural (ej. <em>"Soy intolerante a la lactosa y busco bajar de peso"</em>).</p>
+
+        <div class="barra-voz" role="region" aria-label="Dictado por voz">
+          <button id="btn-voz-perfil" type="button" class="btn-voz" aria-pressed="false">
+            🎤 Dictar por voz
+          </button>
+          <span id="estado-voz" class="estado-voz" aria-live="polite">Dictado inactivo</span>
+        </div>
+
+        <div id="caja-transcripcion" class="caja-transcripcion" hidden>
+          <label for="transcripcion-editable">Transcripción detectada (editable antes de aplicar):</label>
+          <textarea id="transcripcion-editable" rows="2" placeholder="Aquí aparecerá lo que dictes..."></textarea>
+          <div class="acciones-transcripcion">
+            <button id="btn-aplicar-voz" type="button" class="btn-secundario-verde">Aplicar al formulario</button>
+            <button id="btn-limpiar-voz" type="button" class="btn-neutro">Limpiar dictado</button>
+          </div>
+        </div>
+
+        <form id="form-perfil" class="formulario-perfil">
+          <div class="grupo-formulario">
+            <label for="preferencias">Preferencias dietéticas:</label>
+            <select id="preferencias" name="preferencias" required>
+              <option value="">Selecciona una opción</option>
+              <option value="omnivoro">Omnívoro</option>
+              <option value="vegetariano">Vegetariano</option>
+              <option value="vegano">Vegano</option>
+            </select>
+          </div>
+
+          <div class="grupo-formulario">
+            <label for="alergias">Alergias o restricciones:</label>
+            <input type="text" id="alergias" name="alergias" placeholder="Ej. lactosa, gluten, frutos secos (opcional)">
+          </div>
+
+          <div class="grupo-formulario">
+            <label for="objetivo">Objetivo de salud:</label>
+            <select id="objetivo" name="objetivo" required>
+              <option value="">Selecciona tu objetivo</option>
+              <option value="prevencion-anemia">Prevención de anemia (Alto en hierro)</option>
+              <option value="bajar-peso">Bajar de peso / Control calórico</option>
+              <option value="energia">Aumentar energía diaria</option>
+              <option value="equilibrio">Dieta equilibrada general</option>
+            </select>
+          </div>
+
+          <button id="btn-generar" type="submit" class="btn-primario" disabled>Generar mi plan</button>
+        </form>
+
+        <div id="resultado-plan" class="resultado-plan" hidden>
+          <h3>Tu Plan de Comidas Personalizado</h3>
+          <p id="detalle-plan"></p>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTEGRANTE 2: Plan Nutricional con IA Explicable + Control de Sugerencias -->
+    <section id="plan-nutricional" class="seccion contenedor">
+      <div class="seccion-nutricion">
+        <h2>Plan Nutricional: Sugerencias IA y Control Diario</h2>
+        <p>Revisa sugerencias diarias adaptadas a tu perfil, consulta por qué se recomiendan o reemplaza platos manteniendo el balance.</p>
+
+        <div id="recomendaciones-ia" class="bloque-recomendaciones" aria-live="polite">
+          <div class="encabezado-ia">
+            <h3>Sugerencias Diarias Personalizadas</h3>
+            <span id="resumen-perfil-ia" class="etiqueta-perfil">Perfil: Equilibrio general</span>
+          </div>
+          <div id="grid-sugerencias" class="grid-sugerencias"></div>
+        </div>
+
+        <hr class="separador-suave">
+
+        <h3>Registrar Nuevo Hábito o Tarea</h3>
+        <div id="mensaje-feedback" class="mensaje" hidden aria-live="polite"></div>
+
+        <form id="form-nutricional" class="formulario-nutricion" novalidate>
+          <div class="campo">
+            <label for="nombre-tarea">Nombre de la tarea o hábito *</label>
+            <input type="text" id="nombre-tarea" name="nombreTarea" placeholder="Ej. Tomar 2L de agua, Comer ensalada">
+          </div>
+
+          <div class="campo">
+            <label for="categoria-tarea">Categoría *</label>
+            <select id="categoria-tarea" name="categoriaTarea">
+              <option value="">-- Selecciona una categoría --</option>
+              <option value="Hidratación">Hidratación</option>
+              <option value="Alimentación Saludable">Alimentación Saludable</option>
+              <option value="Prevención / Suplementos">Prevención / Suplementos</option>
+              <option value="Planificación">Planificación</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="prioridad-tarea">Prioridad *</label>
+            <select id="prioridad-tarea" name="prioridadTarea">
+              <option value="">-- Selecciona la prioridad --</option>
+              <option value="Alta">Alta</option>
+              <option value="Media">Media</option>
+              <option value="Baja">Baja</option>
+            </select>
+          </div>
+
+          <button type="submit" id="btn-guardar" class="btn-primario">Guardar Hábito</button>
+        </form>
+
+        <div class="contenedor-lista">
+          <h3>Lista de Control Diario</h3>
+          <ul id="lista-tareas" class="lista-tareas"></ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- INTEGRANTE 3: Validación Multimodal de Alimentos / Etiquetas -->
+    <section id="validador-alimentos" class="seccion fondo">
+      <div class="contenedor">
+        <h2>Validación Rápida de Alimentos y Etiquetas</h2>
+        <p>Sube o toma una foto de un plato o etiqueta nutricional para clasificarlo según tu perfil (<strong>Apto</strong>, <strong>Consumo moderado</strong> o <strong>Evitar</strong>).</p>
+
+        <div class="validador-grid">
+          <div class="tarjeta">
+            <h3>1. Seleccionar o capturar imagen</h3>
+            <label for="input-alimento-hai" class="etiqueta-campo">Foto de plato o etiqueta:</label>
+            <input id="input-alimento-hai" type="file" accept="image/*" capture="environment">
+
+            <label for="tipo-muestra-hai" class="etiqueta-campo">O elige una muestra rápida para probar:</label>
+            <select id="tipo-muestra-hai">
+              <option value="ensalada-garbanzos">Bowl de garbanzos, espinaca y palta</option>
+              <option value="yogurt-griego">Yogurt natural y granola con lactosa</option>
+              <option value="snack-ultraprocesado">Snack frito con exceso de sodio y azúcar</option>
+            </select>
+
+            <button id="btn-validar-alimento" type="button" class="btn-secundario-verde">Analizar alimento</button>
+          </div>
+
+          <div id="panel-diagnostico-hai" class="tarjeta diagnostico-hai" hidden aria-live="polite">
+            <div class="cabecera-diagnostico">
+              <h3 id="titulo-diagnostico">Resultado del análisis</h3>
+              <span id="badge-clasificacion" class="badge-estado">Apto</span>
+            </div>
+
+            <img id="preview-alimento-hai" src="" alt="Vista previa del alimento analizado" class="preview-alimento" hidden>
+
+            <p><strong>Confianza del análisis visual:</strong> <span id="confianza-alimento">92%</span></p>
+            <p><strong>Ingredientes clave detectados:</strong> <span id="ingredientes-detectados">--</span></p>
+            <p id="motivo-clasificacion" class="motivo-texto"></p>
+
+            <div class="correccion-ingrediente">
+              <label for="input-corregir-ingrediente">Corregir ingrediente detectado si hubo error:</label>
+              <div class="fila-correccion">
+                <input id="input-corregir-ingrediente" type="text" placeholder="Ej. leche sin lactosa, avena">
+                <button id="btn-corregir-ingrediente" type="button" class="btn-neutro">Corregir ingrediente</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="orientador" class="seccion contenedor">
+      <p class="etiqueta">HU de ejemplo · Consultar objetos encontrados</p>
+      <h2>¿Qué estás buscando?</h2>
+      <p>Elige una categoría y revisa una referencia de demostración. No es un inventario real.</p>
+      <fieldset class="orientador">
+        <legend>Tipo de objeto</legend>
+        <input type="radio" name="objeto" id="mochila" checked><label for="mochila">Una mochila</label>
+        <input type="radio" name="objeto" id="libreta"><label for="libreta">Una libreta</label>
+        <input type="radio" name="objeto" id="abrigo"><label for="abrigo">Un abrigo</label>
+        <div class="resultados">
+          <div class="respuesta mochila">
+            <p class="etiqueta">Referencia AC 014</p>
+            <h3>Mochila encontrada junto al escenario</h3>
+            <p>Una mochila de tela fue entregada a la mesa de ayuda. En una solicitud real, te pediríamos describir un detalle que no sea público.</p>
+          </div>
+          <div class="respuesta libreta">
+            <p class="etiqueta">Referencia AC 021</p>
+            <h3>Libreta encontrada en el puesto de artesanía</h3>
+            <p>Una libreta con hojas escritas quedó junto a una mesa. No publicamos su contenido. Describe una característica para iniciar una revisión de ejemplo.</p>
+          </div>
+          <div class="respuesta abrigo">
+            <p class="etiqueta">Referencia AC 028</p>
+            <h3>Abrigo encontrado en la zona de descanso</h3>
+            <p>Una prenda fue entregada al cierre de la feria. Consulta cómo sería una coordinación de devolución con el equipo.</p>
+          </div>
+          <a class="boton" href="#contacto">Creo que puede ser mío</a>
+        </div>
+      </fieldset>
+      <p class="nota">Referencias inventadas. No se realizan búsquedas ni comprobaciones automáticas. La elección no se transfiere al formulario.</p>
+    </section>
+
+    <section id="proyectos" class="seccion fondo">
+      <div class="contenedor">
+        <p class="etiqueta">Cómo sería el servicio</p>
+        <h2>Un reencuentro con calma.</h2>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <h3>Encontramos</h3>
+            <p>La mesa de ayuda recibiría objetos encontrados sin exhibir detalles privados.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Conversamos</h3>
+            <p>Una persona responsable revisaría los detalles de la solicitud.</p>
+          </article>
+          <article class="tarjeta">
+            <h3>Coordinamos</h3>
+            <p>Si existe coincidencia, se acordaría una devolución en un punto atendido.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="seccion contenedor">
+      <div class="contenedor">
+        <h2>Detrás de cada objeto, una historia.</h2>
+        <div class="galeria">
+          <figure>
+            <img src="imagenes/mochila.jpg" alt="Mochila de referencia para la iniciativa" width="1000" height="667" loading="lazy">
+            <figcaption>Una compañera de recorridos</figcaption>
+          </figure>
+          <figure>
+            <img src="imagenes/feria.jpg" alt="Productos expuestos en una feria" width="1000" height="667" loading="lazy">
+            <figcaption>Un lugar para encontrarnos</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section id="testimonios" class="seccion fondo">
+      <div class="contenedor">
+        <blockquote>“No era solo una libreta. Ahí estaba el dibujo que me hizo mi hija”.</blockquote>
+        <p>Relato ficticio para representar la necesidad del usuario.</p>
+      </div>
+    </section>
+
+    <section id="contacto" class="seccion contenedor">
+      <div class="contenedor dos-columnas">
+        <div>
+          <p class="etiqueta">HU de ejemplo · Solicitar una devolución</p>
+          <h2>Cuéntanos qué recuerdas.</h2>
+          <p>Completa datos ficticios para probar el recorrido. En un servicio real, una persona revisaría tu solicitud antes de coordinar una entrega.</p>
+          <p class="nota">Esta práctica no guarda datos ni registra solicitudes. No ingreses información personal real.</p>
+        </div>
+        <form action="confirmacion.html" method="get" class="formulario">
+          <label for="nombre">Nombre de prueba</label>
+          <input id="nombre" type="text" required maxlength="60" placeholder="Ejemplo: Ana" autocomplete="off">
+          <label for="correo">Correo de prueba</label>
+          <input id="correo" type="email" required placeholder="ana@example.com" autocomplete="off">
+          <label for="actividad">Objeto que buscas</label>
+          <select id="actividad" required>
+            <option value="">Selecciona una categoría</option>
+            <option>Mochila</option>
+            <option>Libreta</option>
+            <option>Abrigo</option>
+          </select>
+          <label for="detalle">Un detalle para reconocerlo</label>
+          <textarea id="detalle" required minlength="8" maxlength="240" rows="3" placeholder="Escribe una característica inventada"></textarea>
+          <div>
+            <input id="acepto" type="checkbox" required>
+            <label for="acepto">Entiendo que es una simulación.</label>
+          </div>
+          <button type="submit" class="boton">Ver el siguiente paso</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Botón flotante circular y ventanas modales existentes -->
+  <button id="btn-flotante-plato" class="boton-flotante-circular" type="button" aria-label="Analizar plato">
+    <img src="imagenes/logo.png" alt="Icono de plato">
+  </button>
+
+  <dialog id="modalSubida" class="mi-modal">
+    <h3>Sube o fotografía tu plato</h3>
+    <p>Selecciona una imagen desde tu dispositivo:</p>
+    <div class="modal-campo">
+      <input id="input-foto-plato" type="file" accept="image/*" capture="environment">
+    </div>
+    <div class="modal-acciones">
+      <button id="btn-analizar-plato" type="button" class="btn-modal-verde">Analizar Plato</button>
+      <button id="btn-cancelar-modal" type="button" class="btn-modal-rojo">Cancelar</button>
+    </div>
+  </dialog>
+
+  <dialog id="modalAnalisis" class="mi-modal">
+    <h3>Resultado del Análisis Nutricional</h3>
+    <div class="tarjeta-analisis">
+      <h4>Plato Detectado: Arroz con Pollo</h4>
+      <img id="img-resultado-plato" src="imagenes/nosotros.jpg" alt="Arroz con Pollo" class="img-analisis">
+      <p><strong>Calorías:</strong> 450 kcal</p>
+      <p><strong>Proteínas:</strong> 30g | <strong>Carbos:</strong> 55g</p>
+      <p class="consejo-analisis"><em>Consejo amigable:</em> Excelente fuente de energía. Te sugerimos acompañarlo con una porción extra de ensalada fresca para sumar fibra.</p>
+    </div>
+    <button id="btn-cerrar-analisis" type="button" class="btn-modal-oscuro">Cerrar</button>
+  </dialog>
+
+  <!-- INTEGRANTE 4: Asistente Conversacional Contextual (Chatbot Flotante HAI) -->
+  <aside id="chatbot-hai" class="chatbot-hai" aria-label="Asistente nutricional">
+    <button id="btn-abrir-chat" type="button" class="btn-chat-toggle" aria-expanded="false" aria-controls="panel-chat">
+      💬 Guía Nutricional
+    </button>
+
+    <div id="panel-chat" class="panel-chat" hidden>
+      <div class="cabecera-chat">
+        <strong>Asistente Happy Food</strong>
+        <div class="controles-chat">
+          <button id="btn-reiniciar-chat" type="button" class="btn-chat-mini" aria-label="Reiniciar conversación">↺</button>
+          <button id="btn-minimizar-chat" type="button" class="btn-chat-mini" aria-label="Minimizar asistente">─</button>
+        </div>
+      </div>
+
+      <p class="aviso-medico-hai">
+        <strong>Aviso:</strong> Sugerencias orientativas; no reemplazan consejo médico profesional.
+      </p>
+
+      <div id="mensajes-chat" class="mensajes-chat" aria-live="polite"></div>
+
+      <div id="chips-chat" class="chips-chat" role="group" aria-label="Respuestas rápidas">
+        <button type="button" class="chip-chat" data-pregunta="inicio">¿Por dónde empezar?</button>
+        <button type="button" class="chip-chat" data-pregunta="sustitucion">Sustituir arroz blanco</button>
+        <button type="button" class="chip-chat" data-pregunta="perfil">Ir a Perfil de Salud</button>
+        <button type="button" class="chip-chat" data-pregunta="validar">Validar un alimento</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- MINI-PESTAÑA 1: Perfil de Salud (Voz + Manual) -->
+    <dialog id="pestana-perfil" class="mini-pestana" aria-labelledby="titulo-pestana-perfil">
+      <div class="cabecera-pestana">
+        <h3 id="titulo-pestana-perfil">Perfil de Salud y Bienestar</h3>
+        <button type="button" class="btn-cerrar-pestana" aria-label="Cerrar pestaña de Perfil de Salud">✕</button>
+      </div>
+
+      <p>Dicta en lenguaje natural o completa tus datos manualmente.</p>
+
+      <div class="barra-voz">
+        <button id="btn-voz-perfil" type="button" class="btn-voz" aria-pressed="false">🎤 Dictar por voz</button>
+        <span id="estado-voz" class="estado-voz" role="status" aria-live="polite">Dictado inactivo</span>
+      </div>
+
+      <div id="caja-transcripcion" class="caja-transcripcion" hidden>
+        <label for="transcripcion-editable">Transcripción editable antes de aplicar:</label>
+        <textarea id="transcripcion-editable" rows="2"></textarea>
+        <div class="acciones-transcripcion">
+          <button id="btn-aplicar-voz" type="button" class="btn-secundario-verde">Aplicar al formulario</button>
+          <button id="btn-limpiar-voz" type="button" class="btn-neutro">Limpiar dictado</button>
+        </div>
+      </div>
+
+      <form id="form-perfil" class="formulario-perfil">
+        <div class="grupo-formulario">
+          <label for="preferencias">Preferencias dietéticas:</label>
+          <select id="preferencias" name="preferencias" required>
+            <option value="">Selecciona una opción</option>
+            <option value="omnivoro">Omnívoro</option>
+            <option value="vegetariano">Vegetariano</option>
+            <option value="vegano">Vegano</option>
+          </select>
+        </div>
+
+        <div class="grupo-formulario">
+          <label for="alergias">Alergias o restricciones:</label>
+          <input type="text" id="alergias" name="alergias" placeholder="Ej. lactosa, gluten, frutos secos">
+        </div>
+
+        <div class="grupo-formulario">
+          <label for="objetivo">Objetivo de salud:</label>
+          <select id="objetivo" name="objetivo" required>
+            <option value="">Selecciona tu objetivo</option>
+            <option value="prevencion-anemia">Prevención de anemia (Alto en hierro)</option>
+            <option value="bajar-peso">Bajar de peso / Control calórico</option>
+            <option value="energia">Aumentar energía diaria</option>
+            <option value="equilibrio">Dieta equilibrada general</option>
+          </select>
+        </div>
+
+        <button id="btn-generar" type="submit" class="btn-primario" disabled>Generar mi plan</button>
+      </form>
+
+      <div id="resultado-plan" class="resultado-plan" hidden aria-live="polite">
+        <h4>Tu Plan de Comidas Personalizado</h4>
+        <p id="detalle-plan"></p>
+      </div>
+    </dialog>
+
+    <!-- MINI-PESTAÑA 2: Plan Nutricional (IA Explicable + Hábitos) -->
+    <dialog id="pestana-plan" class="mini-pestana" aria-labelledby="titulo-pestana-plan">
+      <div class="cabecera-pestana">
+        <h3 id="titulo-pestana-plan">Plan Nutricional y Hábitos</h3>
+        <button type="button" class="btn-cerrar-pestana" aria-label="Cerrar pestaña de Plan Nutricional">✕</button>
+      </div>
+
+      <div id="recomendaciones-ia" class="bloque-recomendaciones" aria-live="polite">
+        <div class="encabezado-ia">
+          <h4>Sugerencias Diarias</h4>
+          <span id="resumen-perfil-ia" class="etiqueta-perfil">Perfil: Equilibrio general</span>
+        </div>
+        <div id="grid-sugerencias" class="grid-sugerencias"></div>
+      </div>
+
+      <h4>Registrar Nuevo Hábito</h4>
+      <div id="mensaje-feedback" class="mensaje" hidden role="status" aria-live="polite"></div>
+
+      <form id="form-nutricional" class="formulario-nutricion" novalidate>
+        <div class="campo">
+          <label for="nombre-tarea">Nombre de la tarea o hábito *</label>
+          <input type="text" id="nombre-tarea" name="nombreTarea" placeholder="Ej. Tomar 2L de agua">
+        </div>
+        <div class="campo">
+          <label for="categoria-tarea">Categoría *</label>
+          <select id="categoria-tarea" name="categoriaTarea">
+            <option value="">-- Selecciona una categoría --</option>
+            <option value="Hidratación">Hidratación</option>
+            <option value="Alimentación Saludable">Alimentación Saludable</option>
+            <option value="Prevención / Suplementos">Prevención / Suplementos</option>
+            <option value="Planificación">Planificación</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="prioridad-tarea">Prioridad *</label>
+          <select id="prioridad-tarea" name="prioridadTarea">
+            <option value="">-- Selecciona la prioridad --</option>
+            <option value="Alta">Alta</option>
+            <option value="Media">Media</option>
+            <option value="Baja">Baja</option>
+          </select>
+        </div>
+        <button type="submit" id="btn-guardar" class="btn-primario">Guardar Hábito</button>
+      </form>
+
+      <h4>Lista de Control Diario</h4>
+      <ul id="lista-tareas" class="lista-tareas"></ul>
+    </dialog>
+
+    <!-- MINI-PESTAÑA 3: Validación Multimodal de Alimentos -->
+    <dialog id="pestana-validador" class="mini-pestana" aria-labelledby="titulo-pestana-validador">
+      <div class="cabecera-pestana">
+        <h3 id="titulo-pestana-validador">Validación de Alimentos y Etiquetas</h3>
+        <button type="button" class="btn-cerrar-pestana" aria-label="Cerrar pestaña de Validación de Alimentos">✕</button>
+      </div>
+
+      <label for="input-alimento-hai" class="etiqueta-campo">Foto de plato o etiqueta:</label>
+      <input id="input-alimento-hai" type="file" accept="image/*" capture="environment">
+
+      <label for="tipo-muestra-hai" class="etiqueta-campo">O elige una muestra rápida:</label>
+      <select id="tipo-muestra-hai">
+        <option value="ensalada-garbanzos">Bowl de garbanzos, espinaca y palta</option>
+        <option value="yogurt-griego">Yogurt natural y granola con lactosa</option>
+        <option value="snack-ultraprocesado">Snack frito con exceso de sodio y azúcar</option>
+      </select>
+
+      <button id="btn-validar-alimento" type="button" class="btn-secundario-verde">Analizar alimento</button>
+
+      <div id="panel-diagnostico-hai" class="diagnostico-hai" hidden aria-live="polite">
+        <div class="cabecera-diagnostico">
+          <h4 id="titulo-diagnostico">Resultado del análisis</h4>
+          <span id="badge-clasificacion" class="badge-estado">Apto</span>
+        </div>
+        <img id="preview-alimento-hai" src="" alt="Vista previa del alimento analizado" class="preview-alimento" hidden>
+        <p><strong>Confianza visual:</strong> <span id="confianza-alimento">92%</span></p>
+        <p><strong>Ingredientes detectados:</strong> <span id="ingredientes-detectados">--</span></p>
+        <p id="motivo-clasificacion" class="motivo-texto"></p>
+
+        <div class="correccion-ingrediente">
+          <label for="input-corregir-ingrediente">Corregir ingrediente detectado:</label>
+          <div class="fila-correccion">
+            <input id="input-corregir-ingrediente" type="text" placeholder="Ej. sin lactosa, avena">
+            <button id="btn-corregir-ingrediente" type="button" class="btn-neutro">Corregir ingrediente</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
+    <!-- MINI-PESTAÑA 4: Asistente Conversacional Contextual -->
+    <dialog id="pestana-guia" class="mini-pestana" aria-labelledby="titulo-pestana-guia">
+      <div class="cabecera-pestana">
+        <h3 id="titulo-pestana-guia">Asistente Nutricional Happy Food</h3>
+        <div class="controles-chat">
+          <button id="btn-reiniciar-chat" type="button" class="btn-neutro" aria-label="Reiniciar conversación">Reiniciar</button>
+          <button type="button" class="btn-cerrar-pestana" aria-label="Cerrar pestaña de Guía">✕</button>
+        </div>
+      </div>
+
+      <p class="aviso-medico-hai">
+        <strong>Aviso:</strong> Sugerencias orientativas; no reemplazan consejo médico profesional.
+      </p>
+
+      <div id="mensajes-chat" class="mensajes-chat" aria-live="polite"></div>
+
+      <div id="chips-chat" class="chips-chat" role="group" aria-label="Respuestas rápidas">
+        <button type="button" class="chip-chat" data-pregunta="inicio">¿Por dónde empezar?</button>
+        <button type="button" class="chip-chat" data-pregunta="sustitucion">Sustituir arroz blanco</button>
+        <button type="button" class="chip-chat" data-pregunta="perfil">Ir a Perfil de Salud</button>
+        <button type="button" class="chip-chat" data-pregunta="validar">Validar un alimento</button>
+      </div>
+    </dialog>
+  <footer class="pie">
+    <div class="contenedor">
+      <p><strong>ACME</strong> · Objetos que vuelven a casa</p>
+      <p>Contacto de ejemplo: hola@ejemplo.org</p>
+      <nav class="redes" aria-label="Redes sociales de referencia">
+        <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/facebook.svg" alt="" width="24" height="24">Facebook</a>
+        <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/instagram.svg" alt="" width="24" height="24">Instagram</a>
+        <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><img src="iconos/youtube.svg" alt="" width="24" height="24">YouTube</a>
+      </nav>
+      <p>© 2026 ACME · Ejemplo educativo ficticio · <a href="FUENTES.txt">Créditos de recursos</a></p>
+    </div>
+  </footer>
+</body>
+</html>
